@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Base</title>
+
+ 
+</head>
+<body>
+    <a href="{% url 'index' %}">lista de pessoas</a> <br>
+    <a href="{% url 'list_alunos' %}">lista de alunos</a>
+
+    <br>
+   {% block content %} {% endblock %}
+
+
+
+
+</body>
+</html>

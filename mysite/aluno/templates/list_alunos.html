@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    {{ alunos }}
+    <br>
+    <a href="{% url 'create_alunos' %}">Novo Aluno</a>    
+    <h2>Bem-vindo</h2>
+    {% for aluno in alunos %}
+        <p> {{  aluno.nome }}  {{  aluno.idade }}</p>
+        <a href=" {% url 'delete_alunos' aluno.id %}">Excluir</a>
+        <a href="{% url 'update_alunos' aluno.id %}">Editar</a>
+
+    {% endfor %}
+
+        
+
+{% endblock %}
